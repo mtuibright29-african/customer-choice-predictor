@@ -1,12 +1,4 @@
-"""
-TANZANIAN CUSTOMER CHOICE PREDICTOR
-Machine Learning Project Test 2
-Group [Your Group Number]
-February 2026
 
-This application predicts customer satisfaction based on product attributes
-and customer demographics in the Tanzanian market.
-"""
 
 import streamlit as st
 import pandas as pd
@@ -648,3 +640,15 @@ if st.checkbox("Show Debug Info", False):
     st.write("### Debug Information")
     st.write(f"Model loaded: {model is not None}")
     st.write(f"Feature names: {feature_names if feature_names else 'Not loaded'}")
+
+
+
+"""
+TANZANIAN CUSTOMER CHOICE PREDICTOR
+Machine Learning Project Test 2
+Group [Your Group Number]
+February 2026
+
+This application predicts customer satisfaction based on product attributes
+and customer demographics in the Tanzanian market.
+"""
