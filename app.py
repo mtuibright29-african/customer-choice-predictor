@@ -17,9 +17,8 @@ import plotly.graph_objects as go
 from datetime import datetime
 import os
 
-# ============================================
 # PAGE CONFIGURATION
-# ============================================
+
 st.set_page_config(
     page_title="Tanzania Customer Choice Predictor",
     page_icon="🇹🇿",
@@ -631,10 +630,8 @@ else:
     if st.checkbox("Show directory contents"):
         files = os.listdir()
         st.write(files)
-
-# ============================================
 # FOOTER
-# ============================================
+
 st.markdown('<div class="footer">', unsafe_allow_html=True)
 st.markdown("---")
 col1, col2, col3 = st.columns(3)
